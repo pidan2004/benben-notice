@@ -1,6 +1,15 @@
 {
   "enabled": true,
-  "notices": [],
+  "notices": [
+    {
+      "content": "歪比巴卜",
+      "enabled": true,
+      "id": "2026-12-27T14:46:03+00:00",
+      "image": "https://raw.githubusercontent.com/pidan2004/benben-notice/main/images/notice-e997122fff66f853.gif",
+      "title": "嘻嘻嘻哈哈哈",
+      "updated_at": "2026-12-27T14:46:03+00:00"
+    }
+  ],
   "welcome": {
     "content": "作者狗头",
     "enabled": true,
